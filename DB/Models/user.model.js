@@ -27,13 +27,12 @@ const userSchema = new mongoose.Schema(
       minLength: 8,
     },
 
-    phoneNumber: [
-      {
-        type: String,
-        required: true,
-        unique: true,
-      },
-    ],
+   phoneNumber: {
+    type: String,
+    required: true,
+    unique: true,
+    trim: true,
+    },
     address: [
       {
         type: String,
